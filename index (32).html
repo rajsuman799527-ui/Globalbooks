@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zero to Entrepreneur – Free E-Book | Global Teen Builders</title>
+<meta name="description" content="Zero to Entrepreneur by Suman Raj. Free e-book for teens in Hindi and English.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0c0c0c; --panel:#171717; --panel2:#1f1f1f; --line:#2a2a2a;
+  --text:#fff; --muted:#8a95a3; --gold1:#f9e03b; --gold2:#b87f35; --red:#ff1a1a;
+  --display:"Outfit",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased;padding:20px 14px 0}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold1);outline-offset:3px}
+
+/* One-screen layout: everything fits the viewport on phone and desktop */
+html,body{height:100%}
+body{height:100dvh;display:flex;flex-direction:column;gap:10px;padding:10px 10px 8px;overflow-x:hidden;overflow-y:auto}
+.nav{flex:none;width:100%;max-width:1100px;margin:0 auto;background:#080808;border-radius:999px;padding:8px 22px;display:flex;align-items:center;border:1px solid #141414}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;line-height:1}
+.brand svg{width:28px;height:28px;flex:none}
+.brand small{display:block;font-size:9px;letter-spacing:.06em;font-weight:700}
+.brand b{display:block;font-size:17px;letter-spacing:.02em;color:var(--red)}
+
+main{flex:1;min-height:0;display:flex;width:100%;max-width:1100px;margin:0 auto}
+.card{flex:1;min-height:0;display:flex;flex-direction:column;background:var(--panel);border:1px solid #2b2b2b;border-radius:32px;padding:clamp(16px,3vh,40px) clamp(18px,5vw,56px);overflow:hidden;position:relative}
+.badge{display:inline-block;border:1px solid #2f4a63;background:#0f1319;border-radius:6px;padding:5px 14px;font-size:12px;font-weight:600;letter-spacing:.12em}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,min(9.5vw,5vh),84px);line-height:1.08;margin:clamp(8px,1.6vh,20px) 0 clamp(8px,1.8vh,22px);letter-spacing:-.01em}
+h1 span{background:linear-gradient(180deg,var(--gold1),#e4b82c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:clamp(12px,1.9vh,19px);line-height:1.45;max-width:620px}
+.stats{display:flex;margin:clamp(10px,2vh,28px) 0 clamp(6px,1vh,10px)}
+.stats div{padding:0 clamp(10px,3vw,26px);border-left:3px solid #3a3a3a;font-family:var(--display);font-weight:700;font-size:clamp(14px,2.3vh,28px);line-height:1.2}
+.stats div:first-child{padding-left:0;border:0}
+.lang{font-size:clamp(12px,1.9vh,16px);margin-bottom:clamp(10px,2vh,22px)}
+.btn{display:block;width:100%;border:1px solid #6a4a1c;border-radius:14px;cursor:pointer;font-family:var(--body);font-weight:600;font-size:clamp(17px,2.8vh,24px);color:#000;padding:clamp(12px,2.4vh,28px) 16px;background:linear-gradient(180deg,var(--gold1) 0%,#dcae35 55%,var(--gold2) 100%);transition:transform .15s,filter .15s,box-shadow .2s}
+.btn:hover{filter:brightness(1.07);box-shadow:0 12px 40px -10px rgba(249,224,59,.45)}
+.btn:active{transform:scale(.99)}
+
+/* Devices: sized by available height, so they always fit */
+.stage{flex:1;min-height:90px;margin-top:clamp(8px,1.6vh,24px);display:flex;justify-content:center;position:relative}
+.devices{position:relative;height:100%;aspect-ratio:.867;max-width:100%}
+.devices::before{content:"";position:absolute;left:50%;top:22%;width:170%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:#222}
+.tablet{position:absolute;z-index:1;right:0;bottom:0;height:100%;aspect-ratio:1/1.54;background:#2b2b2b;border:1px solid #444;border-radius:7%/4.5%;padding:5.5% 5.5% 9%;box-shadow:0 20px 50px rgba(0,0,0,.6)}
+.phone{position:absolute;z-index:2;left:0;bottom:0;height:60%;aspect-ratio:9/17;background:#2b2b2b;border:1px solid #444;border-radius:12%/6.5%;padding:6% 6% 12%;box-shadow:0 16px 40px rgba(0,0,0,.65)}
+.tablet img,.phone img{width:100%;height:100%;object-fit:fill;display:block}
+.tablet::after{content:"";position:absolute;bottom:2.6%;left:50%;width:5%;aspect-ratio:1;border:1px solid #555;border-radius:50%;transform:translateX(-50%)}
+
+@media(min-width:900px){
+  .nav{padding:10px 28px}
+  .card{display:grid;grid-template-columns:1.15fr .85fr;column-gap:40px;align-items:center;grid-template-rows:auto}
+  .info{display:block;position:relative;z-index:3}
+  h1{font-size:clamp(40px,min(5.2vw,8vh),84px)}
+  .lead{font-size:clamp(14px,2.4vh,19px)}
+  .stats div{font-size:clamp(16px,3vh,28px)}
+  .lang{font-size:clamp(13px,2.2vh,16px)}
+  .btn{font-size:clamp(18px,3.2vh,24px);padding:clamp(14px,3vh,28px) 16px}
+  .stage{margin:0;height:100%;max-height:100%}
+  .devices::before{display:none}
+  .devices{align-self:center}
+}
+@media(max-width:899px){
+  .info{flex:none}
+  .phone,.devices::before,.tablet::after{display:none}
+  .devices{aspect-ratio:786/1232}
+  .tablet{left:0;right:0;width:100%;aspect-ratio:auto;background:none;border:0;padding:0;border-radius:6px;box-shadow:0 18px 45px rgba(0,0,0,.7)}
+  .tablet img{border-radius:6px}
+}
+.foot{flex:none;display:flex;justify-content:center;align-items:center;gap:6px 16px;flex-wrap:wrap;font-size:13px;color:#6b7480;padding:2px 0}
+.foot a{display:inline-flex;align-items:center;gap:8px;color:#cfd5dc;font-weight:500}
+.foot a:hover{color:var(--gold1)}
+
+/* Modal */
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.72);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
+.overlay.open{display:flex}
+.modal{background:var(--panel);border:1px solid #333;border-radius:28px;width:100%;max-width:480px;max-height:94vh;overflow:auto;padding:34px 30px 30px;position:relative;animation:pop .22s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.close{position:absolute;top:14px;right:16px;background:none;border:0;color:#999;font-size:28px;cursor:pointer;line-height:1}
+.close:hover{color:#fff}
+.modal h2{font-family:var(--display);font-size:28px;line-height:1.2}
+.modal .sub{color:var(--muted);font-size:15px;margin:6px 0 22px}
+label{display:block;font-size:14px;font-weight:500;margin:14px 0 6px}
+input[type=text],input[type=email],input[type=number]{width:100%;background:#0f0f0f;border:1px solid #333;border-radius:12px;padding:14px 16px;color:#fff;font:inherit;font-size:16px}
+input:focus{outline:none;border-color:var(--gold1);box-shadow:0 0 0 3px rgba(249,224,59,.15)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.langs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:2px}
+.langs input{position:absolute;opacity:0}
+.langs span{display:block;text-align:center;padding:14px;border:1px solid #333;border-radius:12px;cursor:pointer;font-weight:500;transition:.15s;background:#0f0f0f}
+.langs input:checked+span{border-color:var(--gold1);background:rgba(249,224,59,.1);color:var(--gold1)}
+.langs input:focus-visible+span{outline:2px solid var(--gold1);outline-offset:2px}
+.err{color:#ff7b7b;font-size:14px;min-height:20px;margin-top:12px}
+.btn.sm{font-size:18px;padding:18px;margin-top:6px}
+.btn[disabled]{opacity:.6;cursor:wait}
+.note{color:#6c7480;font-size:12.5px;text-align:center;margin-top:14px}
+.done{text-align:center;padding:10px 0}
+.done .tick{width:70px;height:70px;border-radius:50%;background:linear-gradient(180deg,var(--gold1),var(--gold2));color:#000;font-size:36px;display:grid;place-items:center;margin:0 auto 18px}
+.done a.again{display:inline-block;margin-top:18px;color:var(--gold1);font-weight:600;text-decoration:underline}
+.hide{display:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <a href="#" class="brand" aria-label="Global Teen Builders">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 4 37h8l8-18 8 18h8z" fill="#ff1a1a"/></svg>
+    <span><small>GLOBAL TEEN</small><b>BUILDERS</b></span>
+  </a>
+</header>
+
+<main>
+  <section class="card">
+    <div class="info">
+      <span class="badge">E-BOOK</span>
+      <h1>Zero to<br><span>Entrepreneur</span></h1>
+      <p class="lead">Read 'Zero to Entrepreneur' by Suman Raj and go from your first idea to your first sale.</p>
+      <div class="stats">
+        <div>101<br>Pages</div>
+        <div>2 hours of<br>reading</div>
+        <div>100%<br>Free</div>
+      </div>
+      <p class="lang">Language - Hindi and English (both)</p>
+      <button class="btn" id="openBtn" type="button">DOWNLOAD FREE!</button>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="devices">
+        <div class="tablet"><img src="cover.jpg" alt=""></div>
+        <div class="phone"><img src="cover.jpg" alt=""></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <a href="mailto:globalteenbuilders.offical@gmail.com">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg>
+    globalteenbuilders.offical@gmail.com
+  </a>
+  <span>© <span id="yr">2026</span> Global Teen Builders</span>
+</footer>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="modal">
+    <button class="close" id="closeBtn" type="button" aria-label="Close">×</button>
+
+    <form id="form" novalidate>
+      <h2 id="mTitle">Get your free copy</h2>
+      <p class="sub">Apni details daalein aur book turant download karein.</p>
+
+      <label for="name">Name</label>
+      <input type="text" id="name" autocomplete="name" placeholder="Aapka naam" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" autocomplete="email" placeholder="you@gmail.com" required>
+
+      <label for="age">Age</label>
+      <input type="number" id="age" min="5" max="100" inputmode="numeric" placeholder="16" required>
+
+      <label>Language</label>
+      <div class="langs">
+        <label><input type="radio" name="lang" value="english" checked><span>English</span></label>
+        <label><input type="radio" name="lang" value="hindi"><span>हिन्दी</span></label>
+      </div>
+
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn sm" id="submit" type="submit">DOWNLOAD NOW</button>
+      <p class="note">Hum aapki email kabhi spam ke liye use nahi karenge.</p>
+    </form>
+
+    <div class="done hide" id="done">
+      <div class="tick">✓</div>
+      <h2>Thank you!</h2>
+      <p class="sub">Aapki book download ho rahi hai. Agar shuru na ho to neeche click karein.</p>
+      <a class="again" id="again" href="#" download>Download again</a>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ========= SETTINGS ========= */
+const FILES = {
+  english: "Zero_to_Entrepreneur_English.pdf",
+  hindi:   "Zero_to_Entrepreneur_Hindi.pdf"
+};
+/* ============================= */
+
+const $ = id => document.getElementById(id);
+form_clear=()=>{};
+const overlay = $("overlay"), form = $("form"), done = $("done"), err = $("err");
+document.addEventListener("input",()=>{$("err").textContent=""});
+$("yr").textContent = new Date().getFullYear();
+
+function openModal(){ overlay.classList.add("open"); form.classList.remove("hide"); done.classList.add("hide"); setTimeout(()=>$("name").focus(),50); }
+function closeModal(){ overlay.classList.remove("open"); }
+$("openBtn").onclick = openModal;
+$("closeBtn").onclick = closeModal;
+overlay.addEventListener("click", e => { if(e.target === overlay) closeModal(); });
+document.addEventListener("keydown", e => { if(e.key === "Escape") closeModal(); });
+
+function startDownload(url){
+  const a = document.createElement("a");
+  a.href = url; a.download = url.split("/").pop();
+  document.body.appendChild(a); a.click(); a.remove();
+}
+
+async function saveToDatabase(row){
+  const res = await fetch("/api/submit", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(row)
+  });
+  if(!res.ok) throw new Error("save failed " + res.status);
+}
+
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  err.textContent = "";
+  const name = $("name").value.trim(), email = $("email").value.trim().toLowerCase();
+  const age = parseInt($("age").value, 10);
+  const language = form.lang.value;
+
+  if(name.length < 2) return err.textContent = "Please enter your name.";
+  if(!(age >= 5 && age <= 100)) return err.textContent = "Please enter a valid age.";
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return err.textContent = "Please enter a valid email address.";
+
+  const btn = $("submit"); btn.disabled = true; btn.textContent = "Please wait...";
+  try{
+    await saveToDatabase({ name, age, email, language });
+  }catch(ex){
+    console.error(ex);       // database fail ho to bhi user ko book milni chahiye
+  }
+  const url = FILES[language];
+  $("again").href = url;
+  form.classList.add("hide"); done.classList.remove("hide");
+  startDownload(url);
+  btn.disabled = false; btn.textContent = "DOWNLOAD NOW"; form.reset();
+});
+</script>
+</body>
+</html>
